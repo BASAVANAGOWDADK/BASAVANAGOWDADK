@@ -44,13 +44,18 @@
 
 ```mermaid
 flowchart LR
-    U["👥 Users<br/>UK · India · US"] --> G["🛡️ WAF + Application Gateway<br/>multi-site"]
-    G --> C["⚙️ VM Scale Set<br/>autoscaling · Moodle / PHP"]
-    C --> D[("Azure MySQL")]
-    C --> R[("Redis Cache")]
-    C --> F[("NetApp Files")]
-    M["📊 Azure Monitor · App Insights"] -.-> G
-    M -.-> C
+    U["👥 Users<br/>UK · India · US"] -->|HTTPS| G["🛡️ WAF + App Gateway<br/>multi-site"]
+    G --> S["⚙️ VM Scale Set<br/>autoscaling · Moodle / PHP"]
+    C["🕒 Controller VM<br/>cron only"]
+    subgraph DATA["Private data layer"]
+        D[("Azure MySQL")]
+        R[("Managed Redis")]
+        N[("NetApp Files")]
+    end
+    S --> DATA
+    C --> DATA
+    S -.->|outbound| NAT["NAT Gateway"]
+    M["📊 Azure Monitor<br/>App Insights"] -.-> S
 ```
 
 ## 🚀 Featured repositories
