@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="Basavanagowda DK, Cloud Engineer and Azure DevOps Engineer" width="100%">
+  <img src="banner.png" alt="Basavanagowda DK, Azure Cloud Engineer and Moodle/PHP Developer" width="100%">
 </p>
 
 <p align="center">
@@ -12,38 +12,36 @@
   <a href="mailto:basavanagowdadk@gmail.com"><strong>Email</strong></a>
 </p>
 
-Senior Software Engineer at Succeed Technologies, Bengaluru, since August 2022. I keep Azure-hosted Moodle and PHP platforms in production, then make releases, cost, and incidents easier to handle.
+Senior Software Engineer at Succeed Technologies, Bengaluru, with 4+ years in Moodle, PHP and Azure. I build Moodle plugins and integrations, and run the Azure platforms behind them for about **300,000 users** across the UK, India and US.
 
-Open to full-time **Cloud Engineer**, **Azure DevOps Engineer**, and **Cloud + Moodle** roles.
+**Open to** Moodle/PHP Developer and Azure Cloud Engineer roles. **Immediate joiner.** Remote, hybrid or onsite in Bengaluru, Hyderabad, Chennai, Pune, Mumbai and Andhra Pradesh.
 
 ## Proof
 
-| **80%** | **52%** | **50–60** | **VMSS** |
+| **~300K** | **80%** | **52%** | **50–60** |
 | --- | --- | --- | --- |
-| Related Azure gateway cost reduction | Lower than pay-as-you-go with 3-year reservations | Production issues resolved | Autoscaling in production |
+| Users across the UK, India and US | Contributed reduction in related cloud infrastructure cost | Compute below pay-as-you-go with 3-year reservations | Production and client issues resolved |
 
 ## Selected work
 
 | Work | What changed |
 | --- | --- |
-| High-availability Azure, Elearnposh and Omega | VM Scale Set autoscaling with Application Gateway, WAF, Redis, managed MySQL, and shared file storage |
-| WAF and Application Gateway consolidation | One multi-site gateway. Contributed to an 80% reduction in related cost. Level 2 Employee of the Month, June 2025 |
-| 3-year VM and MySQL reservations | About 52% lower than pay-as-you-go. Reservations cover compute through September 2029 |
-| Moodle performance and releases | Reports, courses, and user listings tuned. GitHub Actions and Docker across dev, staging, and production |
-| SCORMBridge | Contributed to secure SCORM delivery. Product Catalyst Award, September 2024 |
+| Azure production architecture (eLearnPOSH, Omega) | VM Scale Set autoscaling with Application Gateway, WAF, Redis, Azure MySQL and NetApp Files, monitored with Azure Monitor and Application Insights |
+| WAF and Application Gateway consolidation | One multi-site gateway. Contributed to an 80% reduction in related cost |
+| Moodle plugins and integrations | Complaints Management, Policy Drafting, Sales Dashboard and more; HiBob and BambooHR integrations; OAuth and SAML SSO |
+| Moodle performance and releases | Reports, courses and user lists tuned; upgrades including Moodle 5.3 |
+| SCORMBridge | Contributed to secure SCORM content delivery |
 
-## Production stack
+## Stack
 
-| Azure | Delivery | Application |
+| Moodle & web | Azure | Delivery |
 | --- | --- | --- |
-| Virtual Machines | GitHub Actions | Moodle LMS |
-| VM Scale Sets | Docker | PHP |
-| Application Gateway | CI/CD | JavaScript |
-| WAF | Linux | MySQL |
-| Redis | Apache, Nginx | REST APIs |
-| Azure MySQL Flexible Server | Monitoring | SCORM |
-| NetApp Files, File Storage | Incident response | Multi-tenant LMS |
-| Reservations, backup, cross-region recovery | Runbooks | |
+| Moodle LMS, plugin development | VMs, VM Scale Sets | GitHub Actions |
+| PHP, Laravel, JavaScript | Application Gateway, WAF | Docker, CI/CD |
+| MySQL, REST APIs | Azure Monitor, Application Insights | Linux, Apache, Nginx |
+| SCORM, SAML, OAuth | Redis, Azure MySQL, NetApp Files | Disaster recovery, runbooks |
+
+Also used at work: AWS EC2, S3, RDS and Route 53.
 
 ## Awards
 
@@ -56,4 +54,4 @@ Open to full-time **Cloud Engineer**, **Azure DevOps Engineer**, and **Cloud + M
 
 ## Training
 
-AZ-104 training at Besant Technologies, May 2024, is training only and not a Microsoft certification. Full-stack development and software testing at QSpiders, June 2022. B.E. Mechanical Engineering, STJIT College of Engineering, Karnataka, 2016–2020.
+AZ-104 (training completed, not a Microsoft certification), Besant Technologies, May 2024. Full-stack development and software testing, QSpiders, June 2022. B.E. Mechanical Engineering, STJIT College of Engineering, Karnataka, 2016–2020.
