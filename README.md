@@ -46,7 +46,7 @@
 flowchart LR
     U["👥 Users<br/>UK · India · US"] -->|HTTPS| G["🛡️ WAF + App Gateway<br/>multi-site"]
     G --> S["⚙️ VM Scale Set<br/>autoscaling · Moodle / PHP"]
-    C["🕒 Controller VM<br/>cron only"]
+    C["🕒 Controller VM<br/>same image and code<br/>runs cron only"]
     subgraph DATA["Private data layer"]
         D[("Azure MySQL")]
         R[("Managed Redis")]
